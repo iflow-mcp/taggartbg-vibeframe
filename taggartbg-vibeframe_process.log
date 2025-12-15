@@ -1,0 +1,5 @@
+[INFO] 项目类型分析: 该项目为Node.js项目，包含package.json文件
+[INFO] 配置文件修改完成: 已将name修改为@iflow-mcp/vibeframe，添加了bin字段，并更新了repository URL
+[INFO] 问题修复完成: 已添加shebang标识并创建out目录
+[ERROR] 项目构建失败: 磁盘空间不足，无法安装依赖
+[INFO] 跳过构建和测试: 由于磁盘空间不足，跳过构建和测试步骤

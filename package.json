@@ -1,5 +1,5 @@
 {
-  "name": "vibeframe",
+  "name": "@iflow-mcp/vibeframe",
   "displayName": "Vibeframe",
   "description": "Create rich visual interfaces for your MCP servers that integrate seamlessly into VS Code, Cursor, and Windsurf.",
   "version": "0.1.1",
@@ -29,10 +29,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/taggartbg/vibeframe.git"
+    "url": "https://github.com/iflow-mcp/taggartbg-vibeframe.git"
   },
   "bugs": {
-    "url": "https://github.com/taggartbg/vibeframe/issues"
+    "url": "https://github.com/iflow-mcp/taggartbg-vibeframe/issues"
   },
   "homepage": "https://www.vibeframe.dev",
   "extensionKind": ["workspace"],
@@ -41,6 +41,9 @@
     "onStartupFinished"
   ],
   "main": "./out/extension.js",
+  "bin": {
+    "vibeframe": "./out/extension.js"
+  },
   "contributes": {
     "commands": [
       {
@@ -103,4 +106,4 @@
   "dependencies": {
     "ws": "^8.8.1"
   }
-} 
+}
